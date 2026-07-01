@@ -1,0 +1,50 @@
+canonical_identifier: bkk:krp/KR6j0411/v1
+canonical_location: https://kanripo.org/bkk/KR6j0411/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 文殊師利寶藏陀羅尼經
+  identifiers:
+    alt_id:
+    - T20n1185B
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1185B.xml
+    old_id: T20n1185B
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit2
+- short: 元
+  label: 元
+  source_xml_id: wit1
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0411_000.yaml, hash: 'sha256:c49f285706a790b809faf6629687e032d937e9343e0c227a3e399972e662b794'}
+  - {seq: 1, filename: KR6j0411_001.yaml, hash: 'sha256:3f72fdedae7679b3e717d8dddf0c770beb3dd9b656b591d6b208901a224edf49'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0411_001.markers.yaml, hash: 'sha256:8432a2257afee11e9c356984a25e0574603ded052ea3c30bc293d532c00f9fea'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0411_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 11824
+  label: '文殊師利寶藏陀羅尼經亦名文殊師利菩薩
+
+    八字三昧法'
+  type: juan
+  level: 1
+hash: sha256:a0e82e2744b8c4ce453b34c16067be784d808c3133340059310194916b6773ad
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
