@@ -28,9 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0411_000.yaml, hash: 'sha256:c49f285706a790b809faf6629687e032d937e9343e0c227a3e399972e662b794'}
-  - {seq: 1, filename: KR6j0411_001.yaml, hash: 'sha256:3f72fdedae7679b3e717d8dddf0c770beb3dd9b656b591d6b208901a224edf49'}
+  - {seq: 1, filename: KR6j0411_001.yaml, hash: 'sha256:869aac354c845f109ffe47a657d1092a97bb7697a9ce61aefdd74d788894ed49'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0411_001.markers.yaml, hash: 'sha256:8432a2257afee11e9c356984a25e0574603ded052ea3c30bc293d532c00f9fea'}
+  - {seq: 0, role: markers, filename: assets/KR6j0411_000.markers.yaml, hash: 'sha256:4c02faa222f2dbbc9e85bd8613db293be79f6e83c8342875d1f545d014304272'}
+  - {seq: 1, role: markers, filename: assets/KR6j0411_001.markers.yaml, hash: 'sha256:827be8b9aff26ec0046eea7101f351885ad2e69e36b35643f6b1c90f7494d011'}
 table_of_contents:
 - ref:
     seq: 1
@@ -44,7 +45,4 @@ table_of_contents:
     八字三昧法'
   type: juan
   level: 1
-hash: sha256:a0e82e2744b8c4ce453b34c16067be784d808c3133340059310194916b6773ad
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:b84f773caa2dcd059309314c35ec17e3f965faca421be7ef860c946efaedae91
