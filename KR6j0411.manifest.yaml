@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0411/v1
 canonical_location: https://kanripo.org/bkk/KR6j0411/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 文殊師利寶藏陀羅尼經
   identifiers:
@@ -28,10 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0411_000.yaml, hash: 'sha256:c49f285706a790b809faf6629687e032d937e9343e0c227a3e399972e662b794'}
-  - {seq: 1, filename: KR6j0411_001.yaml, hash: 'sha256:869aac354c845f109ffe47a657d1092a97bb7697a9ce61aefdd74d788894ed49'}
+  - {seq: 1, filename: KR6j0411_001.yaml, hash: 'sha256:c4fe29aba412f10ed879be516f57d75c93e7ceb6a72219da2a3d3350cee58a45'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0411_000.markers.yaml, hash: 'sha256:4c02faa222f2dbbc9e85bd8613db293be79f6e83c8342875d1f545d014304272'}
-  - {seq: 1, role: markers, filename: assets/KR6j0411_001.markers.yaml, hash: 'sha256:827be8b9aff26ec0046eea7101f351885ad2e69e36b35643f6b1c90f7494d011'}
+  - {seq: 1, role: markers, filename: assets/KR6j0411_001.markers.yaml, hash: 'sha256:a56b7c7cad2ed1aa5a7ca4a1a1e5982ab5c47879a957b075ceb59ea41eec4060'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,4 +45,7 @@ table_of_contents:
     八字三昧法'
   type: juan
   level: 1
-hash: sha256:b84f773caa2dcd059309314c35ec17e3f965faca421be7ef860c946efaedae91
+hash: sha256:4f55895cd6e441db713106a1d8a7e1b04dc8b381d9b465ba93d13ed6a8ef0fe4
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
